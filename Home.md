@@ -15,27 +15,33 @@ This OKR mainly affects customers, the company, recycling partners, and regulato
 ### Metric 1: Trade-in Participation Rate
 - **Metric:** Percentage of active customers who complete a trade-in  
 - **Experiment:** A/B test three incentive models (cash, store credit, tiered rewards) over a 3-month period across randomly assigned user groups  
+  - **Participants:** Active WhosHome customers (roommates, couples, and small families across diverse income levels and locations)  
 - **Success Threshold:** ≥25% participation  
 - **Failure Threshold:** ≤10% participation  
-- **Participants:** Active WhosHome customers (roommates, couples, and small families across diverse income levels and locations)
 
 ---
 
 ### Metric 2: Recycling/Refurbishment Effectiveness
 - **Metric:** Percentage of returned devices that are successfully recycled or refurbished  
 - **Experiment:** Pilot with two certified recycling partners processing equal batches of returned devices and comparing outcomes  
+  - **Participants:** Recycling/refurbishment partners and returned WhosHome devices from participating customers  
 - **Success Threshold:** ≥70% of devices properly recycled or refurbished  
 - **Failure Threshold:** ≤50% properly processed  
-- **Participants:** Recycling/refurbishment partners and returned WhosHome devices from participating customers  
 
 ---
 
 ### Metric 3: Customer Satisfaction Score
 - **Metric:** Average customer satisfaction score from post-trade-in survey (0–100%)  
 - **Experiment:** Post-trade-in survey distributed to all users who complete the program, measuring ease, fairness, clarity, and trust  
+  - **Participants:** Customers who complete the trade-in process (roommates, couples, and small families across diverse demographics)  
+  - **Survey Questions (1–10 scale):**
+    - “How easy was the trade-in process?”  
+    - “How fair was the reward you received?”  
+    - “How confident are you that your device will be properly recycled?”  
+    - “How clear were the instructions for completing the trade-in?”  
+    - “How likely are you to recommend this program to others?”  
 - **Success Threshold:** ≥80% average satisfaction score and ≥70% recommendation rate  
 - **Failure Threshold:** ≤60% average satisfaction score or ≤50% recommendation rate  
-- **Participants:** Customers who complete the trade-in process (roommates, couples, and small families across diverse demographics)
 
 ---
 
