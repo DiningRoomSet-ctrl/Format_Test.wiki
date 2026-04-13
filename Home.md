@@ -1,4 +1,4 @@
-# 1: Objective and Key Result
+## 1: Objective and Key Result
 
 ## Objective
 Design and launch a sustainable lifecycle program for the WhoseHome dock that minimizes environmental impact and incentivizes responsible recycling.
@@ -10,7 +10,7 @@ This OKR mainly affects customers, the company, recycling partners, and regulato
 
 ---
 
-# 2: Metrics with Experimentation
+## 2: Metrics with Experimentation
 
 ## Metric 1: Trade-in Participation Rate
 - **Metric:** Percentage of active customers who complete a trade-in  
@@ -39,7 +39,7 @@ This OKR mainly affects customers, the company, recycling partners, and regulato
 
 ---
 
-# 3: Ethical Impact(s) / Issue(s)
+## 3: Ethical Impact(s) / Issue(s)
 
 The main ethical issue in this OKR is whether the sustainability effort is genuinely impactful or misleading. A trade-in program could reduce e-waste, but it could also encourage overconsumption if customers replace devices more frequently just to receive incentives. This creates a tension between environmental goals and business incentives.
 
@@ -73,7 +73,7 @@ One scenario is a customer trading in a device expecting it to be recycled, but 
 
 ---
 
-# 4: Ethical Safeguards
+## 4: Ethical Safeguards
 
 The first safeguard is transparency. WhosHome should clearly communicate what materials are recyclable and what happens to returned devices, avoiding exaggerated sustainability claims.  
 
@@ -89,7 +89,7 @@ These safeguards can be measured through audits, participation data, and custome
 
 ---
 
-# 5: References
+## 5: References
 
 [1] V. Forti, C. P. Baldé, R. Kuehr, and G. Bel. 2020. *The Global E-waste Monitor 2020*. United Nations University, International Telecommunication Union, and International Solid Waste Association. Retrieved from https://www.itu.int/en/itu-d/environment/documents/toolbox/gem_2020_def.pdf  
 
